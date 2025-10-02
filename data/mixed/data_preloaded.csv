@@ -1,0 +1,28 @@
+Biomasa,Parametro,Valor,Unidad,Observaciones
+Madera,Humedad,12.5,%,Madera seca, buena para combustión
+Madera,Materia seca,87.5,%,Alta concentración de energía
+Madera,Poder calorífico,19,MJ/kg MS,Similar al carbón vegetal en rendimiento
+Madera,Densidad energética,5,kWh/kg,Alta eficiencia energética
+Madera,Contenido de cenizas,1.25,%,Genera pocas cenizas
+Madera,Producción eléctrica potencial,1100,kWh/ton seca,Según eficiencia del motor o turbina
+Caña,Tipo de biomasa,Bagazo de caña de azúcar,, 
+Caña,Poder calorífico (PCI),8.25,GJ/tonelada,Equivale a 2.29 MWh/tonelada
+Caña,Contenido de humedad,45,%, 
+Caña,Eficiencia de conversión a electricidad,22.5,%,Típico en calderas y turbinas
+Caña,Energía eléctrica generada por tonelada,0.55,MWh/tonelada, 
+Caña,Energía térmica disponible,2.25,MWh/tonelada, 
+Café,Humedad (pergamino seco),11,%,Pergamino más estable
+Café,Humedad (pulpa fresca),60,%,Pulpa requiere secado
+Café,Materia seca (pulpa fresca),40,%,La fracción más aprovechable es el pergamino
+Café,Materia seca (pergamino seco),89,%, 
+Café,Poder calorífico (pulpa),17,MJ/kg MS,Comparable al bagazo de caña y maderas blandas
+Café,Poder calorífico (pergamino),19,MJ/kg MS, 
+Café,Densidad energética,4.75,kWh/kg seco,Depende de humedad y compactación
+Café,Contenido de cenizas,2.5,%,Bajo contenido, buena combustión
+Café,Producción eléctrica potencial,1000,kWh/ton seca,Según eficiencia del sistema (25–30%)
+Estiércol,Humedad antes del secado,62.5,%, 
+Estiércol,Humedad después del secado,11.5,%, 
+Estiércol,Poder calorífico,13.5,MJ/kg, 
+Estiércol,Materia seca,88.5,%, 
+Estiércol,Energía eléctrica por tonelada,900,kWh/ton, 
+

@@ -1,0 +1,7 @@
+biomasa,humedad,materia_seca,poder_calorifico,densidad_energetica,contenido_cenizas,energia_electrica,energia_termica,eficiencia_conversion
+Madera,12.5,87.5,19,5,1.25,1100,, 
+Caña,45,,8.25,, ,550,2.25,22.5
+Café (pulpa),60,40,17,4.75,2.5,1000,,25
+Café (pergamino),11,89,19,4.75,2.5,1000,,25
+Estiércol,11.5,88.5,13.5,, ,900,, 
+
